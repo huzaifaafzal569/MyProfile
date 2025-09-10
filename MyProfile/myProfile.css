@@ -1,0 +1,55 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+  color: #333;
+  margin: 20px;
+  line-height: 1.6;
+}
+
+h1,
+h2 {
+  color: #2c3e50;
+}
+
+#profile-title {
+  text-align: center;
+  margin-top: 10px;
+}
+
+img {
+  display: block;
+  margin: 0 auto 20px;
+  border-radius: 10px;
+  border: 2px solid #ccc;
+}
+
+p {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 20px;
+}
+
+ol,
+ul,
+dl {
+  max-width: 500px;
+  margin: 10px auto 20px;
+  padding: 0 20px;
+}
+
+dl dt {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+dl dd {
+  margin-left: 20px;
+  margin-bottom: 5px;
+}
+
+video {
+  display: block;
+  margin: 20px auto;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+}
